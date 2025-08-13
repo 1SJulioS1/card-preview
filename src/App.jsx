@@ -4,12 +4,12 @@ function App() {
   return (
     <>
       <main className="flex justify-center items-center bg-yellow-300/95 min-h-screen font-figtree">
-        <article className="max-w-[375px] h-auto bg-white rounded-lg shadow-[10px_10px_rgba(0,0,0,1)] border-1">
+        <article className="max-w-[375px] h-auto bg-white rounded-xl shadow-[10px_10px_rgba(0,0,0,1)] border-1">
           <div className="flex flex-col h-auto gap-3.5 px-5 my-5">
             <img
               src={cover}
               alt="Blog image preview"
-              className="max-w-90 h-auto rounded-lg "
+              className="max-w-90 h-auto rounded-xl "
             />
 
             <span className="text-center  max-w-20 p-1 rounded-md bg-yellow-300/95 text-[16px] font-bold ">
